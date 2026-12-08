@@ -28,18 +28,19 @@ export const PROJECTS: Project[] = [
     title: 'Doodle Plaza',
     category: 'React + Next.js',
     description:
-      'A small social platform for pixel art, inspired by Miiverse and Flipnote. Users draw posts on a 320×120 canvas, share them in themed plazas, react with a "Yeah!" and respond to a daily drawing prompt.',
+      'A small social platform for pixel art, inspired by Miiverse and Flipnote. Users draw posts on a 320×120 canvas, share them in themed plazas and react with a "Yeah!".',
     image: '/assets/images/web/doodle-plaza.webp',
     github: 'https://github.com/dylanduley/doodle-plaza',
     site: 'https://doodle-plaza.vercel.app/',
   },
   {
-    title: 'Snake Game',
-    category: 'Java',
+    title: 'Personal Website',
+    category: 'Angular',
     description:
-      'A recreation of the classic Snake game in Java, using JFrame and Canvas for rendering.',
-    image: '/assets/images/web/snake.webp',
-    github: 'https://github.com/dylanduley/snake-game',
+      'This site. Built with Angular and SCSS as a home for my professional work and artwork.',
+    image: '/assets/images/web/website.webp',
+    github: 'https://github.com/dylanduley/personal-website-angular',
+    site: 'https://www.dylanduley.com/',
   },
   {
     title: 'Random Quotes',
@@ -50,12 +51,11 @@ export const PROJECTS: Project[] = [
     site: 'https://dylanduley.github.io/random-quotes/',
   },
   {
-    title: 'Personal Website',
-    category: 'Angular',
+    title: 'Snake Game',
+    category: 'Java',
     description:
-      'This site. Built with Angular and SCSS as a home for my professional work and artwork.',
-    image: '/assets/images/web/website.webp',
-    github: 'https://github.com/dylanduley/personal-website-angular',
-    site: 'https://www.dylanduley.com/',
+      'A recreation of the classic Snake game in Java, using JFrame and Canvas for rendering.',
+    image: '/assets/images/web/snake.webp',
+    github: 'https://github.com/dylanduley/snake-game',
   },
 ];

@@ -1,6 +1,7 @@
 import { DOCUMENT } from '@angular/common';
 import { Component, inject } from '@angular/core';
 import { HeroComponent } from '../../components/hero/hero.component';
+import { WaveComponent } from '../../components/wave/wave.component';
 import { SkillSectionComponent } from '../../components/skills-section/skill-section.component';
 import { ExperienceSectionComponent } from '../../components/experience-section/experience-section.component';
 
@@ -25,7 +26,7 @@ const HERO_PRELOADS = [
 
 @Component({
   selector: 'app-home',
-  imports: [HeroComponent, SkillSectionComponent, ExperienceSectionComponent],
+  imports: [HeroComponent, WaveComponent, SkillSectionComponent, ExperienceSectionComponent],
   templateUrl: './home.component.html',
   styleUrl: './home.component.scss',
 })

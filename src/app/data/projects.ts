@@ -16,6 +16,15 @@ export const PROJECTS: Project[] = [
     image: '/assets/images/web/life-insurance.webp',
   },
   {
+    title: 'Steady: CBT Companion',
+    category: 'Next.js + TypeScript',
+    description:
+      'A product design case study: a CBT practice app for clients and a caseload dashboard for therapists. Clients check in, journal and work through exercises, then choose exactly what to share, so therapists can see who needs attention before each session. Uses synthetic data only.',
+    image: '/assets/images/web/steady.webp',
+    github: 'https://github.com/dylanduley/behavioral-health',
+    site: 'https://behavioral-health-steady.vercel.app/',
+  },
+  {
     title: 'Doodle Plaza',
     category: 'React + Next.js',
     description:

@@ -1,16 +1,26 @@
 .intro-grid {
   display: grid;
-  grid-template-columns: minmax(220px, 320px) 1fr;
+  grid-template-columns: minmax(220px, 340px) 1fr;
   align-items: center;
-  gap: 3.5rem;
+  gap: 5rem;
 }
 
 .portrait {
   position: relative;
-  isolation: isolate;
   width: 100%;
-  max-width: 320px;
+  max-width: 340px;
   margin: 0;
+  padding: 8px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 210deg,
+    var(--c-sun),
+    var(--c-coral),
+    var(--c-cyan),
+    var(--c-seafoam),
+    var(--c-sun)
+  );
+  box-shadow: 0 30px 60px -30px var(--shadow-strong);
 
   img {
     display: block;
@@ -18,92 +28,57 @@
     height: auto;
     aspect-ratio: 1;
     object-fit: cover;
-    border: 3px solid var(--outline);
+    border: 6px solid var(--bg);
     border-radius: 50%;
   }
 }
 
-.portrait-backdrop {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  transform: translate(22px, 18px);
-}
-
-.backdrop-sun {
-  fill: var(--c-sun);
-}
-
-.backdrop-wave-back {
-  fill: var(--c-seafoam);
-}
-
-.backdrop-wave-front {
-  fill: var(--c-ocean);
-}
-
-.backdrop-ring {
-  fill: none;
-  stroke: var(--outline);
-  stroke-width: 3px;
-  vector-effect: non-scaling-stroke;
-}
-
-.bubble {
-  padding: 2rem 2.2rem;
-
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    top: 50%;
-    border-style: solid;
-  }
-
-  &::before {
-    left: -24px;
-    margin-top: -14px;
-    border-width: 14px 24px 14px 0;
-    border-color: transparent var(--line) transparent transparent;
-  }
-
-  &::after {
-    left: -20px;
-    margin-top: -11px;
-    border-width: 11px 20px 11px 0;
-    border-color: transparent var(--surface) transparent transparent;
-  }
-
+.intro-text {
   h2 {
-    margin: 0 0 1rem;
-    font-size: clamp(1.9rem, 4vw, 2.4rem);
-    font-weight: 900;
+    margin: 0.25rem 0 1.5rem;
+    font-size: clamp(2rem, 3.6vw, 2.75rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
   }
 
   p {
     margin: 0 0 1rem;
-    color: var(--text-muted);
+    color: var(--text);
     font-size: 1.05rem;
-    line-height: 1.75;
+    line-height: 1.7;
 
     &:last-child {
       margin-bottom: 0;
     }
   }
 
+  .intro-hello {
+    margin: 0 0 0.25rem;
+    font-family: var(--font-hand);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--accent-text);
+  }
+
+  .intro-lead {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+
   strong {
+    font-weight: 600;
     color: var(--text);
   }
 }
 
 .facts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1.5rem;
-  margin-top: 3.5rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-top: 4rem;
   padding: 0;
   list-style: none;
 }
@@ -111,8 +86,8 @@
 .fact {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
-  padding: 1.25rem 1.3rem;
+  gap: 0.2rem;
+  padding: 1.6rem 1.6rem 1.5rem;
 
   &:nth-child(4n + 1) {
     --accent: var(--c-cyan);
@@ -127,28 +102,30 @@
     --accent: var(--c-coral);
   }
 
-  app-icon {
-    display: grid;
-    place-items: center;
-    width: 42px;
-    height: 42px;
-    margin-bottom: 0.4rem;
-    color: var(--ink);
-    background: var(--accent);
-    border: 2px solid var(--outline);
-    border-radius: 50%;
-  }
-
   strong {
-    font-size: 1.8rem;
-    font-weight: 900;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
     line-height: 1.1;
   }
+}
 
-  span {
-    color: var(--text-muted);
-    font-size: 0.92rem;
-  }
+.fact-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 1.1rem;
+  font-size: 1.15rem;
+  color: color-mix(in srgb, var(--accent) 55%, var(--text));
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  border-radius: 12px;
+  border: 1.5px solid color-mix(in srgb, currentColor 45%, transparent);
+}
+
+.fact-label {
+  color: var(--text-muted);
+  font-size: 0.98rem;
 }
 
 @media (max-width: 800px) {
@@ -159,24 +136,45 @@
   }
 
   .portrait {
-    max-width: 260px;
+    max-width: 220px;
   }
 
-  .bubble {
-    &::before {
-      top: -24px;
-      left: 50%;
-      margin: 0 0 0 -14px;
-      border-width: 0 14px 24px;
-      border-color: transparent transparent var(--line);
+  .intro-text {
+    p {
+      font-size: 1.02rem;
     }
 
-    &::after {
-      top: -20px;
-      left: 50%;
-      margin: 0 0 0 -11px;
-      border-width: 0 11px 20px;
-      border-color: transparent transparent var(--surface);
+    .intro-lead {
+      font-size: 1.15rem;
     }
+  }
+
+  .facts {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .facts {
+    gap: 0.75rem;
+  }
+
+  .fact {
+    padding: 1.15rem 1.1rem 1.1rem;
+
+    strong {
+      font-size: 1.6rem;
+    }
+  }
+
+  .fact-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 0.75rem;
+  }
+
+  .fact-label {
+    font-size: 0.88rem;
   }
 }

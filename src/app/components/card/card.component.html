@@ -1,5 +1,9 @@
-<article class="comic-card card">
+<article class="surface card">
   <span class="card-accent" aria-hidden="true"></span>
+
+  @if (icon()) {
+    <span class="card-icon" aria-hidden="true"><app-icon [name]="icon()!" /></span>
+  }
 
   <h3 class="card-title">{{ title() }}</h3>
 

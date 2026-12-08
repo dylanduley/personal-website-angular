@@ -24,8 +24,9 @@ export class HeaderComponent {
 
   readonly links = [
     { path: '/', label: 'Home', exact: true },
-    { path: '/about', label: 'About me', exact: false },
+    { path: '/about', label: 'About', exact: false },
     { path: '/portfolio', label: 'Portfolio', exact: false },
+    { path: '/art', label: 'Art', exact: false },
   ];
 
   readonly isMobileMenuOpen = signal(false);

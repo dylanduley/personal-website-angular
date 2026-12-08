@@ -1,6 +1,7 @@
-<section class="section section--inked experience-section" id="experience">
+<section class="section experience-section" id="experience">
+  <app-wave class="flip" />
   <div class="container">
-    <app-section-header label="Work & Education" header="Experience" align="center" />
+    <app-section-header label="Work & Education" header="Experience" />
 
     <ol class="timeline">
       @for (item of items; track item.role) {
@@ -9,7 +10,7 @@
             <img [src]="item.logo" [alt]="item.logoAlt" loading="lazy" decoding="async" />
           </div>
 
-          <div class="comic-card content">
+          <div class="surface content">
             <span class="period">{{ item.period }}</span>
             <h3 class="role">{{ item.role }}</h3>
             <span class="company">{{ item.org }}</span>

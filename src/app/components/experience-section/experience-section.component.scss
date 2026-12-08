@@ -11,6 +11,8 @@
   --exp-img: url('/assets/images/web/experience.webp');
 
   isolation: isolate;
+  padding-top: calc(4.5rem + clamp(44px, 6vw, 96px));
+  padding-bottom: calc(5rem + clamp(44px, 6vw, 96px));
   background: var(--bg-alt);
 
   &::after {
@@ -93,8 +95,9 @@
   height: var(--logo-size);
   border-radius: 50%;
   background: var(--white);
-  border: 2px solid var(--outline);
-  box-shadow: 3px 3px 0 var(--ring, var(--c-cyan));
+  box-shadow:
+    0 0 0 3px var(--ring, var(--c-cyan)),
+    0 10px 24px -10px var(--shadow-strong);
   overflow: hidden;
 
   img {
@@ -106,14 +109,17 @@
 
 .content {
   flex: 1;
-  padding: 1.25rem 1.5rem;
+  padding: 1.5rem 1.85rem;
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  backdrop-filter: saturate(160%) blur(16px);
+  -webkit-backdrop-filter: saturate(160%) blur(16px);
 }
 
 .period {
   display: inline-block;
   margin-bottom: 0.35rem;
   font-family: var(--font-hand);
-  font-size: 1.3rem;
+  font-size: 1.4rem;
   font-weight: 700;
   line-height: 1;
   color: var(--text-muted);
@@ -121,20 +127,22 @@
 
 .role {
   margin: 0;
-  font-size: 1.2rem;
-  font-weight: 800;
+  font-size: 1.3rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
 }
 
 .company {
   display: block;
   margin-top: 0.2rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-text);
 }
 
 .description {
-  margin: 0.8rem 0 0;
+  margin: 0.85rem 0 0;
   color: var(--text-muted);
+  font-size: 1.02rem;
   line-height: 1.65;
 }
 
@@ -149,5 +157,12 @@
 
   .content {
     padding: 1rem 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-section {
+    padding-top: calc(3.5rem + 44px);
+    padding-bottom: calc(3.5rem + 44px);
   }
 }

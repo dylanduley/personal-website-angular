@@ -5,119 +5,78 @@
 }
 
 .banner {
-  --banner-bg: var(--ocean-gradient);
-  --banner-glow: color-mix(
-    in srgb,
-    color-mix(in srgb, var(--c-sun) 45%, var(--white)) 60%,
-    transparent
+  --banner-photo: url('/assets/images/web/hero-day.webp');
+  --banner-tint: linear-gradient(
+    115deg in oklab,
+    color-mix(in srgb, var(--sky-deep) 88%, transparent),
+    color-mix(in srgb, var(--sky-mid) 72%, transparent) 50%,
+    color-mix(in srgb, var(--sky-bright) 62%, transparent)
   );
-  --banner-text: var(--on-dark);
-  --banner-muted: var(--on-dark);
-  --banner-title-shadow: 0 2px 12px color-mix(in srgb, var(--ink) 35%, transparent);
-  --eyebrow: var(--on-dark);
-
-  --banner-dots: color-mix(in srgb, var(--white) 12%, transparent);
-  --banner-dot-size: 28px 28px;
+  --banner-muted: color-mix(in srgb, var(--on-dark) 90%, transparent);
+  --eyebrow: var(--c-sun);
+  --wave-h: clamp(40px, 5vw, 76px);
 
   position: relative;
   isolation: isolate;
-  padding: calc(var(--header-h) + 4.5rem) 0 4.5rem;
-  color: var(--banner-text);
-  overflow: hidden;
-  border-bottom: 2px solid var(--wave-line);
+  padding: calc(var(--header-h) + 2rem) 0 calc(1.75rem + var(--wave-h));
+  color: var(--on-dark);
+  background:
+    var(--banner-tint),
+    var(--banner-photo) center 35% / cover no-repeat,
+    var(--night);
 
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background-image:
-      radial-gradient(var(--banner-dots) 1.5px, transparent 1.6px),
-      radial-gradient(
-        circle at 88% 6%,
-        var(--banner-glow),
-        color-mix(in srgb, var(--banner-glow) 30%, transparent) 22%,
-        transparent 42%
-      ),
-      var(--banner-bg);
-    background-size: var(--banner-dot-size), auto, auto;
+  @media (max-width: 800px) {
+    --banner-photo: url('/assets/images/web/hero-day-sm.webp');
   }
 }
 
 :host-context([data-theme='dark']) .banner {
   --focus: var(--c-cyan);
-  --banner-bg: linear-gradient(var(--navy), var(--navy));
-  --banner-glow: color-mix(in srgb, var(--c-cyan) 32%, transparent);
+  --banner-photo: url('/assets/images/web/hero-night.webp');
+  --banner-tint: linear-gradient(
+    115deg in oklab,
+    color-mix(in srgb, #0a2639 86%, transparent),
+    color-mix(in srgb, #123d73 68%, transparent) 50%,
+    color-mix(in srgb, #0f5552 62%, transparent)
+  );
   --banner-muted: var(--on-dark-muted);
-  --banner-dots: color-mix(in srgb, var(--white) 8%, transparent);
-}
 
-.banner-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2.5rem;
+  @media (max-width: 800px) {
+    --banner-photo: url('/assets/images/web/hero-night-sm.webp');
+  }
 }
 
 .banner-text {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  max-width: 640px;
+  align-items: center;
+  text-align: center;
 }
 
 h1 {
-  margin: 1.2rem 0 0.8rem;
-  font-size: clamp(2.4rem, 6vw, 3.8rem);
-  font-weight: 800;
-  color: var(--banner-text);
-  text-shadow: var(--banner-title-shadow);
+  margin: 0.4rem 0 0.5rem;
+  font-size: clamp(2.25rem, 4.5vw, 3.25rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  text-shadow: 0 2px 18px color-mix(in srgb, var(--night) 35%, transparent);
 }
 
 p {
   margin: 0;
+  max-width: 600px;
   font-size: 1.15rem;
-  line-height: 1.7;
+  line-height: 1.55;
   color: var(--banner-muted);
-}
-
-.banner-aside {
-  flex: 0 0 400px;
-  height: 250px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.banner-aside:empty {
-  display: none;
+  text-shadow: 0 1px 10px color-mix(in srgb, var(--night) 40%, transparent);
 }
 
 @media (max-width: 800px) {
   .banner {
-    --banner-bg: linear-gradient(
-      to bottom in oklab,
-      var(--sky-deep),
-      var(--sky-mid) 55%,
-      var(--sky-bright)
-    );
-
-    padding: calc(var(--header-h) + 3rem) 0 3.5rem;
+    padding: calc(var(--header-h) + 1.75rem) 0 calc(1.5rem + var(--wave-h));
   }
 
-  .banner-inner {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .banner-text {
-    align-items: center;
-  }
-
-  .banner-aside {
-    flex-basis: auto;
-    width: 100%;
-    max-width: 320px;
-    height: 200px;
+  p {
+    font-size: 1.05rem;
   }
 }

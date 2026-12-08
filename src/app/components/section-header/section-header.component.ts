@@ -9,5 +9,5 @@ export class SectionHeaderComponent {
   readonly label = input('');
   readonly header = input('');
   readonly description = input('');
-  readonly align = input<'left' | 'center'>('left');
+  readonly align = input<'left' | 'center'>('center');
 }

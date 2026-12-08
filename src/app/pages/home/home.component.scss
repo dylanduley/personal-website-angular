@@ -1,5 +1,7 @@
 .hero-backdrop {
   --focus: var(--c-sun);
+
+  position: relative;
   --hero-art: url('/assets/images/web/hero-day.webp');
   --hero-sky: var(--night);
   --hero-tint: linear-gradient(
@@ -7,7 +9,6 @@
     color-mix(in srgb, var(--night) 22%, var(--white))
   );
 
-  border-bottom: 2px solid var(--outline);
   background:
     var(--hero-tint),
     var(--hero-art) center / cover no-repeat,

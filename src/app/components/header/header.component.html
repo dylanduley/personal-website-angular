@@ -1,16 +1,14 @@
 <header class="header">
-  <div class="header-left">
-    <a routerLink="/" class="brand-link" aria-label="Dylan Duley - Home Page">
-      <img
-        class="brand-mark"
-        src="/assets/images/logo.webp"
-        alt=""
-        width="120"
-        height="63"
-        decoding="async"
-      />
-    </a>
-  </div>
+  <a routerLink="/" class="brand-link" aria-label="Dylan Duley - Home Page">
+    <img
+      class="brand-mark"
+      src="/assets/images/logo.webp"
+      alt=""
+      width="120"
+      height="63"
+      decoding="async"
+    />
+  </a>
 
   <div class="header-right">
     <nav class="nav-desktop" aria-label="Main Navigation">
@@ -19,40 +17,35 @@
           [routerLink]="link.path"
           routerLinkActive="active"
           [routerLinkActiveOptions]="{ exact: link.exact }"
-          class="nav-button"
+          ariaCurrentWhenActive="page"
+          class="nav-link"
         >
-          <span class="btn-text">{{ link.label }}</span>
+          {{ link.label }}
         </a>
       }
     </nav>
 
     <button
       type="button"
-      class="nav-button icon-button theme-toggle-btn"
+      class="icon-btn theme-toggle"
       (click)="theme.toggle()"
       [attr.aria-pressed]="theme.isDark()"
       aria-label="Dark mode"
       title="Toggle dark mode"
     >
-      <span class="btn-text">
-        <span class="theme-icons">
-          <app-icon class="icon-light" name="sun" />
-          <app-icon class="icon-dark" name="moon" />
-        </span>
-      </span>
+      <app-icon class="icon-light" name="sun" />
+      <app-icon class="icon-dark" name="moon" />
     </button>
 
     <button
       type="button"
-      class="nav-button icon-button hamburger"
+      class="icon-btn hamburger"
       (click)="toggleMenu()"
       [attr.aria-expanded]="isMobileMenuOpen()"
       aria-controls="mobile-nav"
       aria-label="Toggle navigation menu"
     >
-      <span class="btn-text">
-        <app-icon [name]="isMobileMenuOpen() ? 'xmark' : 'bars'" />
-      </span>
+      <app-icon [name]="isMobileMenuOpen() ? 'xmark' : 'bars'" />
     </button>
   </div>
 </header>
@@ -69,9 +62,10 @@
         [routerLink]="link.path"
         routerLinkActive="active"
         [routerLinkActiveOptions]="{ exact: link.exact }"
-        class="nav-button mobile"
+        ariaCurrentWhenActive="page"
+        class="nav-mobile-link"
       >
-        <span class="btn-text">{{ link.label }}</span>
+        {{ link.label }}
       </a>
     }
   </div>

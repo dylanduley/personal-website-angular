@@ -1,5 +1,18 @@
 <footer class="footer">
-  <div class="footer-inner">
+  <app-wave class="footer-wave" />
+
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="/assets/images/logo.webp" alt="" width="120" height="63" decoding="async" />
+      <p>Full stack software engineer and product designer.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      @for (link of links; track link.path) {
+        <a [routerLink]="link.path">{{ link.label }}</a>
+      }
+    </nav>
+
     <div class="social-links">
       @for (link of socialLinks; track link.url) {
         <a [href]="link.url" target="_blank" rel="noopener" [attr.aria-label]="link.label">
@@ -7,7 +20,12 @@
         </a>
       }
     </div>
+  </div>
 
+  <div class="container footer-bottom">
     <small>© {{ year }} Dylan Duley</small>
+    <button type="button" class="to-top" (click)="scrollToTop()">
+      Back to top <app-icon name="arrow-right" />
+    </button>
   </div>
 </footer>

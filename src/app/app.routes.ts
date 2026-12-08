@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { HomeComponent } from './pages/home/home.component';
 import { AboutComponent } from './pages/about/about.component';
 import { PortfolioComponent } from './pages/portfolio/portfolio.component';
+import { ArtComponent } from './pages/art/art.component';
 import { NotFoundComponent } from './pages/not-found/not-found.component';
 
 export interface RouteSeo {
@@ -38,8 +39,17 @@ export const routes: Routes = [
     title: 'Portfolio | Dylan Duley',
     data: {
       seo: {
-        description:
-          'Professional and personal software projects by Dylan Duley, plus paintings and sketches.',
+        description: 'Professional and personal software projects by Dylan Duley.',
+      } satisfies RouteSeo,
+    },
+  },
+  {
+    path: 'art',
+    component: ArtComponent,
+    title: 'Art | Dylan Duley',
+    data: {
+      seo: {
+        description: 'Paintings and sketches by Dylan Duley.',
       } satisfies RouteSeo,
     },
   },

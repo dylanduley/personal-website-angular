@@ -4,5 +4,6 @@ export const serverRoutes: ServerRoute[] = [
   { path: '', renderMode: RenderMode.Prerender },
   { path: 'about', renderMode: RenderMode.Prerender },
   { path: 'portfolio', renderMode: RenderMode.Prerender },
+  { path: 'art', renderMode: RenderMode.Prerender },
   { path: '**', renderMode: RenderMode.Server, status: 404 },
 ];

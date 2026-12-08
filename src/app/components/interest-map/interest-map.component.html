@@ -6,7 +6,7 @@
       description="Each line is a category of things I like. Hover a station to learn more."
     />
 
-    <div class="comic-card map-card">
+    <div class="surface map-card">
       <div class="map-title" aria-hidden="true">
         <strong>Map of Interests</strong>
         <span>Things I like, by line</span>
@@ -81,7 +81,7 @@
 
           @if (tooltip(); as tip) {
             <div
-              class="comic-card tooltip"
+              class="surface tooltip"
               [class.is-below]="tip.below"
               [attr.data-align]="tip.align"
               [style.left.%]="tip.left"

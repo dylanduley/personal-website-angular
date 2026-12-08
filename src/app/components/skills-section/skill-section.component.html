@@ -1,4 +1,4 @@
-<section class="section section--grid" id="skills">
+<section class="section skills" id="skills">
   <div class="container">
     <app-section-header
       label="Expertise"
@@ -8,7 +8,12 @@
 
     <div class="skills-grid">
       @for (group of skillGroups; track group.title) {
-        <app-card [title]="group.title" [description]="group.description" [tags]="group.tags" />
+        <app-card
+          [icon]="group.icon"
+          [title]="group.title"
+          [description]="group.description"
+          [tags]="group.tags"
+        />
       }
     </div>
   </div>

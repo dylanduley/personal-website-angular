@@ -1,34 +1,32 @@
 <section class="hero">
   <div class="hero-content">
-    <div class="hero-profile-container">
+    <div class="hero-avatar">
       <img
-        class="hero-profile-image"
         src="/assets/images/web/profile.webp"
-        alt="Profile picture of Dylan"
+        alt="Portrait of Dylan Duley"
         width="190"
         height="190"
         fetchpriority="high"
       />
     </div>
 
-    <div class="hero-description-container">
-      <span class="hero-label">Full Stack Software Engineer</span>
+    <p class="hero-greeting">Hi there, I'm</p>
+    <h1>Dylan Duley</h1>
+    <p class="hero-role">Senior Engineer &amp; Product Designer</p>
 
-      <h1>Dylan Duley</h1>
+    <div class="hero-actions">
+      <a class="hero-btn hero-btn--primary" routerLink="/portfolio">
+        View my work <app-icon name="arrow-right" />
+      </a>
+      <a class="hero-btn hero-btn--glass" routerLink="/about">About me</a>
+    </div>
 
-      <p class="hero-subtitle">
-        I build full stack web applications for the life insurance industry, from Angular interfaces
-        to Java Spring services. Here you'll find my experience, education and projects, along with
-        some of my artwork.
-      </p>
-
-      <div class="social-links hero-social-links">
-        @for (link of socialLinks; track link.url) {
-          <a [href]="link.url" target="_blank" rel="noopener" [attr.aria-label]="link.label">
-            <app-icon [name]="link.icon" />
-          </a>
-        }
-      </div>
+    <div class="social-links hero-social-links">
+      @for (link of socialLinks; track link.url) {
+        <a [href]="link.url" target="_blank" rel="noopener" [attr.aria-label]="link.label">
+          <app-icon [name]="link.icon" />
+        </a>
+      }
     </div>
   </div>
 </section>

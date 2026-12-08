@@ -9,14 +9,12 @@ import { IconComponent } from '../../components/icon/icon.component';
   template: `
     <app-page-banner
       label="404"
-      title="Page not found"
+      heading="Page not found"
       subtitle="This page doesn't exist or may have moved."
     />
-    <section class="section">
+    <section class="section section--page">
       <div class="container cta">
-        <a class="comic-btn" routerLink="/">
-          <span>Back to the home page <app-icon name="arrow-right" /></span>
-        </a>
+        <a class="btn" routerLink="/">Back to the home page <app-icon name="arrow-right" /></a>
       </div>
     </section>
   `,

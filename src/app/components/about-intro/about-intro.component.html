@@ -1,23 +1,6 @@
-<section class="section intro">
+<section class="section section--page intro">
   <div class="container intro-grid">
     <figure class="portrait">
-      <svg class="portrait-backdrop" viewBox="0 0 100 100" aria-hidden="true">
-        <defs>
-          <clipPath id="portrait-clip"><circle cx="50" cy="50" r="49" /></clipPath>
-        </defs>
-        <g clip-path="url(#portrait-clip)">
-          <circle class="backdrop-sun" cx="50" cy="50" r="49" />
-          <path
-            class="backdrop-wave-back"
-            d="M0 66 Q12.5 60 25 66 T50 66 T75 66 T100 66 V100 H0Z"
-          />
-          <path
-            class="backdrop-wave-front"
-            d="M0 76 Q12.5 70 25 76 T50 76 T75 76 T100 76 V100 H0Z"
-          />
-        </g>
-        <circle class="backdrop-ring" cx="50" cy="50" r="49" />
-      </svg>
       <img
         src="/assets/images/web/about-portrait.webp"
         alt="Dylan Duley"
@@ -27,12 +10,16 @@
       />
     </figure>
 
-    <div class="comic-card bubble">
-      <h2>Hi, I'm <span class="marker">Dylan</span>.</h2>
-      <p>
+    <div class="intro-text">
+      <p class="intro-hello">Nice to meet you!</p>
+      <h2>I'm <span class="marker">Dylan</span>.</h2>
+      <p class="intro-lead">
         I'm a senior full stack software engineer at <strong>LIDP Consulting Services</strong>,
         where I work across the frontend and backend of Titanium, a life insurance policy management
-        platform. I enjoy the whole process of building software, from the first design through each
+        platform.
+      </p>
+      <p>
+        I enjoy the whole process of building software, from the first design through each
         iteration, with a focus on efficiency and user experience.
       </p>
       <p>
@@ -42,18 +29,18 @@
         ACS, AIRC and ALMI professional designations in insurance.
       </p>
       <p>
-        Outside of work, I draw and paint. A selection of my artwork is in the gallery on my
-        portfolio page.
+        Outside of work, I draw and paint.
+        <a class="text-link" routerLink="/art">See my artwork <app-icon name="arrow-right" /></a>
       </p>
     </div>
   </div>
 
   <ul class="container facts">
     @for (fact of facts; track fact.label) {
-      <li class="comic-card fact">
-        <app-icon [name]="fact.icon" />
+      <li class="surface fact">
+        <span class="fact-icon" aria-hidden="true"><app-icon [name]="fact.icon" /></span>
         <strong>{{ fact.value }}</strong>
-        <span>{{ fact.label }}</span>
+        <span class="fact-label">{{ fact.label }}</span>
       </li>
     }
   </ul>

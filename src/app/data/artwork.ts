@@ -14,7 +14,7 @@ export const ARTWORKS: Artwork[] = [
   },
   {
     id: 2,
-    title: 'Early morning by the beach',
+    title: 'Early morning',
     medium: 'Painting',
     imageUrl: '/assets/images/art/painting-2.jpg',
   },

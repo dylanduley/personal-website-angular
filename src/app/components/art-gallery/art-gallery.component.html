@@ -8,13 +8,16 @@
         (click)="open(art, frame)"
         [attr.aria-label]="'View ' + art.title"
       >
-        <span class="tape" aria-hidden="true"></span>
-        <img
-          [src]="art.imageUrl"
-          [alt]="art.title + ', ' + art.medium"
-          loading="lazy"
-          decoding="async"
-        />
+        <span class="wood">
+          <span class="mat">
+            <img
+              [src]="art.imageUrl"
+              [alt]="art.title + ', ' + art.medium"
+              loading="lazy"
+              decoding="async"
+            />
+          </span>
+        </span>
         <span class="caption">
           <span class="title">{{ art.title }}</span>
           <span class="medium">{{ art.medium }}</span>

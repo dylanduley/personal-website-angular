@@ -61,7 +61,6 @@
   color-scheme: light;
 
   --radius: 22px;
-  --spring: cubic-bezier(0.68, -0.55, 0.265, 1.55);
   --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
 
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
@@ -302,9 +301,9 @@ html:has(dialog.lightbox[open]) {
     transform: none !important;
   }
 
-  .frame:hover,
-  .frame:focus-visible {
-    transform: rotate(var(--tilt)) !important;
+  .frame:hover .wood,
+  .frame:focus-visible .wood {
+    transform: none !important;
   }
 }
 

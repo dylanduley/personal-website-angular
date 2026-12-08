@@ -25,6 +25,15 @@ export const PROJECTS: Project[] = [
     site: 'https://behavioral-health-steady.vercel.app/',
   },
   {
+    title: 'Budget Kit',
+    category: 'React + Next.js',
+    description:
+      'A design system and budget planning app, built by an AI agent team I set up and led. A library of 22 accessible React components, documented in Storybook, powers a planner for income, category budgets and expenses, with charts, CSV export and a six-month history. All data stays in the browser.',
+    image: '/assets/images/web/budget-kit.webp',
+    github: 'https://github.com/dylanduley/budget-kit',
+    site: 'https://budget-kit-react.vercel.app/',
+  },
+  {
     title: 'Doodle Plaza',
     category: 'React + Next.js',
     description:

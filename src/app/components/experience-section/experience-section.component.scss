@@ -1,17 +1,12 @@
-app-section-header {
-  --text: #fff;
-  --text-muted: color-mix(in srgb, #fff 88%, transparent);
-  --eyebrow: var(--c-sun);
-
-  text-shadow: 0 2px 14px color-mix(in srgb, var(--night) 55%, transparent);
+:host {
+  --eyebrow: var(--text);
 }
 
 .experience-section {
   --exp-wash: linear-gradient(
     to bottom,
-    color-mix(in srgb, var(--night) 45%, transparent),
-    color-mix(in srgb, var(--night) 12%, transparent) 30%,
-    transparent 50%
+    color-mix(in srgb, var(--bg) 20%, transparent),
+    transparent 20%
   );
   --exp-img: url('/assets/images/web/experience.webp');
 
@@ -27,7 +22,7 @@ app-section-header {
     z-index: -1;
     background:
       var(--exp-wash),
-      var(--exp-img) center / cover no-repeat;
+      var(--exp-img) center 55% / cover no-repeat;
     filter: saturate(1.05);
   }
 

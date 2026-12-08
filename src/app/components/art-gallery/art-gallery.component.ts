@@ -15,9 +15,12 @@ export class ArtGalleryComponent {
 
   private readonly dialog = viewChild.required<ElementRef<HTMLDialogElement>>('dialog');
   private opener: HTMLElement | null = null;
+  private openedByKeyboard = false;
 
-  open(art: Artwork, opener: HTMLElement): void {
+  open(art: Artwork, opener: HTMLElement, event: MouseEvent): void {
     this.opener = opener;
+    // detail is 0 when the button was activated with Enter or Space
+    this.openedByKeyboard = event.detail === 0;
     this.selected.set(art);
     this.dialog().nativeElement.showModal();
   }
@@ -28,7 +31,11 @@ export class ArtGalleryComponent {
 
   onClosed(): void {
     this.selected.set(null);
-    this.opener?.focus();
+    if (this.openedByKeyboard) {
+      this.opener?.focus();
+    } else if (document.activeElement === this.opener) {
+      this.opener?.blur();
+    }
     this.opener = null;
   }
 

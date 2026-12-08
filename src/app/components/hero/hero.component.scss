@@ -36,16 +36,9 @@
   width: 180px;
   height: 180px;
   margin-bottom: 1.6rem;
-  padding: 5px;
+  padding: 4px;
   border-radius: 50%;
-  background: conic-gradient(
-    from 210deg,
-    var(--c-sun),
-    var(--c-coral),
-    var(--c-cyan),
-    var(--c-seafoam),
-    var(--c-sun)
-  );
+  background: var(--photo-ring);
   box-shadow: 0 24px 50px -18px color-mix(in srgb, var(--night) 80%, transparent);
 
   img {

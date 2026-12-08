@@ -60,6 +60,8 @@
     0 22px 44px -16px color-mix(in srgb, var(--ink) 24%, transparent);
   color-scheme: light;
 
+  --photo-ring: linear-gradient(to bottom, var(--c-sun), var(--c-seafoam) 50%, var(--c-cyan));
+
   --radius: 22px;
   --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
 

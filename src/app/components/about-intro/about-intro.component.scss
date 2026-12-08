@@ -10,16 +10,9 @@
   width: 100%;
   max-width: 340px;
   margin: 0;
-  padding: 8px;
+  padding: 4px;
   border-radius: 50%;
-  background: conic-gradient(
-    from 210deg,
-    var(--c-sun),
-    var(--c-coral),
-    var(--c-cyan),
-    var(--c-seafoam),
-    var(--c-sun)
-  );
+  background: var(--photo-ring);
   box-shadow: 0 30px 60px -30px var(--shadow-strong);
 
   img {

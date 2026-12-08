@@ -5,7 +5,7 @@
         #frame
         type="button"
         class="frame"
-        (click)="open(art, frame)"
+        (click)="open(art, frame, $event)"
         [attr.aria-label]="'View ' + art.title"
       >
         <span class="wood">

@@ -54,6 +54,15 @@ export const PROJECTS: Project[] = [
     site: 'https://www.dylanduley.com/',
   },
   {
+    title: 'Pong',
+    category: 'HTML + CSS + JS',
+    description:
+      'A retro, pixel-art Pong game in plain JavaScript with no dependencies. Play against a CPU on three difficulty levels or with a friend on one keyboard, with a ball that speeds up each hit, a saved high score, chiptune sound effects and a day/night mode.',
+    image: '/assets/images/web/pong.webp',
+    github: 'https://github.com/dylanduley/pong-js',
+    site: 'https://dylanduley.github.io/pong-js/',
+  },
+  {
     title: 'Random Quotes',
     category: 'HTML + CSS + JS',
     description: 'A static site that displays a random quote from a curated collection.',

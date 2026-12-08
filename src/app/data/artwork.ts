@@ -26,7 +26,7 @@ export const ARTWORKS: Artwork[] = [
   },
   {
     id: 4,
-    title: 'Sadie Sink',
+    title: 'Stranger Things',
     medium: 'Sketch',
     imageUrl: '/assets/images/art/sketch-1.jpg',
   },

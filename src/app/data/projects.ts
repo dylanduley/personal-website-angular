@@ -9,15 +9,8 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    title: 'Insurance Policy Management Platform',
-    category: 'Angular + Spring',
-    description:
-      'My current work at LIDP. I develop across the full stack of a life insurance policy management platform: responsive dashboards and validated, API-driven forms on the frontend, and services that manage the policy lifecycle and handle data securely on the backend.',
-    image: '/assets/images/web/life-insurance.webp',
-  },
-  {
     title: 'Steady: CBT Companion',
-    category: 'Next.js + TypeScript',
+    category: 'Next.js + Tailwind CSS',
     description:
       'A product design case study: a CBT practice app for clients and a caseload dashboard for therapists. Clients check in, journal and work through exercises, then choose exactly what to share, so therapists can see who needs attention before each session. Uses synthetic data only.',
     image: '/assets/images/web/steady.webp',
@@ -26,7 +19,7 @@ export const PROJECTS: Project[] = [
   },
   {
     title: 'Budget Kit',
-    category: 'React + Next.js',
+    category: 'Next.js + Storybook',
     description:
       'A design system and budget planning app, built by an AI agent team I set up and led. A library of 22 accessible React components, documented in Storybook, powers a planner for income, category budgets and expenses, with charts, CSV export and a six-month history. All data stays in the browser.',
     image: '/assets/images/web/budget-kit.webp',
@@ -34,8 +27,17 @@ export const PROJECTS: Project[] = [
     site: 'https://budget-kit-react.vercel.app/',
   },
   {
+    title: 'Covera: Agency Management',
+    category: 'React + Vite',
+    description:
+      'A demo agency management platform for a fictional insurance agency. Agents and admins work from a dashboard with an underwriting approval queue, client search, book of business, renewals, claims timelines, a service desk and reports. Built with Vite, Tailwind CSS and Recharts, using synthetic data only.',
+    image: '/assets/images/web/covera.webp',
+    github: 'https://github.com/dylanduley/agency-management-platform',
+    site: 'https://agency-management-platform-covera.vercel.app/',
+  },
+  {
     title: 'Doodle Plaza',
-    category: 'React + Next.js',
+    category: 'Next.js + Supabase',
     description:
       'A small social platform for pixel art, inspired by Miiverse and Flipnote. Users draw posts on a 320×120 canvas, share them in themed plazas and react with a "Yeah!".',
     image: '/assets/images/web/doodle-plaza.webp',
@@ -44,7 +46,7 @@ export const PROJECTS: Project[] = [
   },
   {
     title: 'Personal Website',
-    category: 'Angular',
+    category: 'Angular + SCSS',
     description:
       'This site. Built with Angular and SCSS as a home for my professional work and artwork.',
     image: '/assets/images/web/website.webp',
@@ -61,9 +63,9 @@ export const PROJECTS: Project[] = [
   },
   {
     title: 'Snake Game',
-    category: 'Java',
+    category: 'Java + Swing',
     description:
-      'A recreation of the classic Snake game in Java, using JFrame and Canvas for rendering.',
+      'A recreation of the classic Snake game in Java, built with Swing and drawn on a JPanel.',
     image: '/assets/images/web/snake.webp',
     github: 'https://github.com/dylanduley/snake-game',
   },

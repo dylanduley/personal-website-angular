@@ -18,7 +18,7 @@ export const routes: Routes = [
     data: {
       seo: {
         description:
-          'Dylan Duley, senior full stack software engineer. Skills, experience and education.',
+          'Dylan Duley, senior software engineer and product designer. Skills, experience and education.',
       } satisfies RouteSeo,
     },
   },
@@ -29,7 +29,7 @@ export const routes: Routes = [
     data: {
       seo: {
         description:
-          'About Dylan Duley: senior full stack engineer at LIDP, UF computer science student and artist.',
+          'About Dylan Duley: senior full stack engineer at LIDP, product designer, UF computer science student and artist.',
       } satisfies RouteSeo,
     },
   },

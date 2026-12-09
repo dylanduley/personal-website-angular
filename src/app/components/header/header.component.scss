@@ -47,6 +47,14 @@
   opacity: 1;
 }
 
+:host(.is-scrolled) .brand-mark {
+  filter: drop-shadow(0 0 0.7px color-mix(in srgb, var(--ink) 75%, transparent));
+}
+
+:host-context([data-theme='dark']) .brand-mark {
+  filter: none;
+}
+
 .header-right,
 .nav-desktop {
   display: flex;
@@ -74,6 +82,7 @@
   display: block;
   width: 5.25rem;
   height: auto;
+  transition: filter 0.3s var(--ease);
 
   @media (max-width: 768px) {
     width: 4.5rem;

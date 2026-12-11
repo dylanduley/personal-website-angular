@@ -6,14 +6,33 @@
       description="The languages, frameworks and tools I use to build and ship applications."
     />
 
-    <div class="skills-grid">
+    <div class="cards">
       @for (group of skillGroups; track group.title) {
-        <app-card
-          [icon]="group.icon"
-          [title]="group.title"
-          [description]="group.description"
-          [tags]="group.tags"
-        />
+        <section class="surface card">
+          <h3 class="card-title">
+            <span class="card-icon" aria-hidden="true"><app-icon [name]="group.icon" /></span>
+            {{ group.title }}
+          </h3>
+          <p class="card-description">{{ group.description }}</p>
+          <ul class="tools">
+            @for (tool of group.tags; track tool) {
+              @let logo = logos[tool];
+              <li class="tool">
+                @if (logo) {
+                  <svg
+                    [attr.viewBox]="logo.viewBox"
+                    [style.color]="logo.color"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path [attr.d]="logo.path" />
+                  </svg>
+                }
+                {{ tool }}
+              </li>
+            }
+          </ul>
+        </section>
       }
     </div>
   </div>

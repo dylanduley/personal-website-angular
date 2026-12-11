@@ -55,9 +55,6 @@
   --card-shadow:
     0 1px 2px color-mix(in srgb, var(--ink) 5%, transparent),
     0 10px 30px -12px color-mix(in srgb, var(--ink) 16%, transparent);
-  --card-shadow-hover:
-    0 2px 4px color-mix(in srgb, var(--ink) 6%, transparent),
-    0 22px 44px -16px color-mix(in srgb, var(--ink) 24%, transparent);
   color-scheme: light;
 
   --photo-ring: linear-gradient(to bottom, var(--c-sun), var(--c-seafoam) 50%, var(--c-cyan));
@@ -87,9 +84,6 @@
   --card-shadow:
     0 1px 2px color-mix(in srgb, black 30%, transparent),
     0 12px 32px -14px color-mix(in srgb, black 60%, transparent);
-  --card-shadow-hover:
-    0 2px 4px color-mix(in srgb, black 30%, transparent),
-    0 24px 48px -16px color-mix(in srgb, black 70%, transparent);
   color-scheme: dark;
 }
 
@@ -181,14 +175,6 @@ html:has(dialog.lightbox[open]) {
   border: 2px solid var(--card-border);
   border-radius: var(--radius);
   box-shadow: var(--card-shadow);
-  transition:
-    transform 0.4s var(--ease),
-    box-shadow 0.4s var(--ease);
-}
-
-.surface--lift:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--card-shadow-hover);
 }
 
 .eyebrow {
@@ -204,18 +190,6 @@ html:has(dialog.lightbox[open]) {
   background: linear-gradient(100deg, transparent 0 1%, var(--marker) 2% 97%, transparent 98%)
     no-repeat 0 90% / 100% 0.35em;
   padding: 0 0.08em;
-}
-
-.tag {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.3rem 0.75rem;
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--text);
-  background: var(--tag-bg);
-  border-radius: 999px;
-  white-space: nowrap;
 }
 
 .btn {
@@ -298,7 +272,6 @@ html:has(dialog.lightbox[open]) {
     animation-iteration-count: 1 !important;
   }
 
-  .surface--lift:hover,
   .project-media:hover img {
     transform: none !important;
   }

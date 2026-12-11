@@ -35,11 +35,15 @@
   (click)="onDialogClick($event)"
 >
   @if (selected(); as art) {
-    <figure class="surface lightbox-card">
-      <button type="button" class="close" (click)="close()" aria-label="Close">
-        <app-icon name="xmark" />
-      </button>
-      <img [src]="art.imageUrl" [alt]="art.title" decoding="async" />
+    <button type="button" class="close" (click)="close()" aria-label="Close">
+      <app-icon name="xmark" />
+    </button>
+    <figure class="lightbox-figure">
+      <span class="wood">
+        <span class="mat">
+          <img [src]="art.imageUrl" [alt]="art.title" decoding="async" />
+        </span>
+      </span>
       <figcaption>
         <strong>{{ art.title }}</strong>
         <span>{{ art.medium }}</span>

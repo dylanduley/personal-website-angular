@@ -110,10 +110,10 @@
   height: 44px;
   margin-bottom: 1.1rem;
   font-size: 1.15rem;
-  color: color-mix(in srgb, var(--accent) 55%, var(--text));
-  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  color: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  background: var(--accent);
+  border: 1.5px solid color-mix(in srgb, var(--accent) 55%, var(--ink));
   border-radius: 12px;
-  border: 1.5px solid color-mix(in srgb, currentColor 45%, transparent);
 }
 
 .fact-label {

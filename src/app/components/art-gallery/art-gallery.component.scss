@@ -144,7 +144,7 @@
   margin: 0;
   padding: 0.8rem;
   max-width: min(900px, 100%);
-  border-radius: 18px;
+  border-radius: var(--radius);
   cursor: default;
 
   img {

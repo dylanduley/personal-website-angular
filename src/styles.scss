@@ -47,7 +47,7 @@
   --text: var(--ink);
   --text-muted: var(--slate);
   --line: color-mix(in srgb, var(--ink) 10%, transparent);
-  --card-border: #dccbaf;
+  --card-border: #b8a07a;
   --accent-text: var(--c-ocean);
   --focus: var(--c-ocean);
   --marker: color-mix(in srgb, var(--c-sun) 50%, transparent);
@@ -62,7 +62,7 @@
 
   --photo-ring: linear-gradient(to bottom, var(--c-sun), var(--c-seafoam) 50%, var(--c-cyan));
 
-  --radius: 22px;
+  --radius: 16px;
   --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
 
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
@@ -79,7 +79,7 @@
   --text: #f2f2f4;
   --text-muted: #c0c4cb;
   --line: color-mix(in srgb, var(--white) 10%, transparent);
-  --card-border: #30353d;
+  --card-border: #474e58;
   --accent-text: #7cc4ff;
   --focus: var(--c-cyan);
   --marker: color-mix(in srgb, var(--c-cyan) 40%, transparent);
@@ -178,7 +178,7 @@ html:has(dialog.lightbox[open]) {
   position: relative;
   background: var(--surface);
   color: var(--text);
-  border: 1.5px solid var(--card-border);
+  border: 2px solid var(--card-border);
   border-radius: var(--radius);
   box-shadow: var(--card-shadow);
   transition:

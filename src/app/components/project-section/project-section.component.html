@@ -3,7 +3,7 @@
     <div class="project-showcase">
       @for (project of projects; track project.title) {
         @let link = project.site ?? project.github;
-        <article class="surface surface--lift project-panel">
+        <article class="surface project-panel">
           @if (link) {
             <a
               class="project-media is-linked"
@@ -16,7 +16,7 @@
               <img
                 [src]="project.image"
                 [attr.srcset]="project.srcset"
-                sizes="(max-width: 860px) 100vw, 540px"
+                sizes="(max-width: 860px) 100vw, (min-width: 1100px) 360px, 540px"
                 alt=""
                 loading="lazy"
                 decoding="async"
@@ -27,7 +27,7 @@
               <img
                 [src]="project.image"
                 [attr.srcset]="project.srcset"
-                sizes="(max-width: 860px) 100vw, 540px"
+                sizes="(max-width: 860px) 100vw, (min-width: 1100px) 360px, 540px"
                 [alt]="project.title"
                 loading="lazy"
                 decoding="async"

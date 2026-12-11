@@ -40,123 +40,212 @@
   );
 }
 
-.timeline {
-  --logo-size: 62px;
-
-  position: relative;
+.experience {
+  display: grid;
+  gap: 1.25rem;
   max-width: 860px;
   margin: 0 auto;
-  padding: 0;
-  list-style: none;
-}
-
-.experience-item {
-  position: relative;
-  display: flex;
-  align-items: flex-start;
-  gap: 1.5rem;
-
-  & + & {
-    margin-top: 2rem;
-  }
-
-  &:not(:last-child)::before {
-    content: '';
-    position: absolute;
-    top: calc(var(--logo-size) / 2);
-    bottom: calc(-2rem - var(--logo-size) / 2);
-    left: calc(var(--logo-size) / 2 - 1.5px);
-    width: 3px;
-    background: repeating-linear-gradient(to bottom, var(--paper) 0 14px, transparent 14px 22px);
-    filter: drop-shadow(0 0 1px color-mix(in srgb, var(--ink) 70%, transparent));
-  }
-
-  &:nth-child(4n + 1) .logo {
-    --ring: var(--c-cyan);
-  }
-  &:nth-child(4n + 2) .logo {
-    --ring: var(--c-seafoam);
-  }
-  &:nth-child(4n + 3) .logo {
-    --ring: var(--c-sun);
-  }
-  &:nth-child(4n + 4) .logo {
-    --ring: var(--c-coral);
-  }
 }
 
 .logo {
-  position: relative;
-  z-index: 1;
+  display: block;
   flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  width: var(--logo-size);
-  height: var(--logo-size);
-  border-radius: 50%;
-  background: var(--white);
-  box-shadow:
-    0 0 0 3px var(--ring, var(--c-cyan)),
-    0 10px 24px -10px var(--shadow-strong);
+  width: 44px;
+  height: 44px;
   overflow: hidden;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 10%, transparent);
 
   img {
+    display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    transform: scale(1.3);
+  }
+
+  &--lg {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
   }
 }
 
-.content {
+.org {
+  display: block;
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.role {
+  padding: 1.85rem 2rem 1.75rem;
+}
+
+.role-head {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.role-heading {
   flex: 1;
-  padding: 1.5rem 1.85rem;
-  background: color-mix(in srgb, var(--surface) 90%, transparent);
-  backdrop-filter: saturate(160%) blur(16px);
-  -webkit-backdrop-filter: saturate(160%) blur(16px);
+  min-width: 0;
+
+  .org {
+    margin-top: 0.2rem;
+  }
+}
+
+.role-title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
 }
 
 .period {
-  display: inline-block;
-  margin-bottom: 0.35rem;
+  align-self: flex-start;
+  flex-shrink: 0;
   font-family: var(--font-hand);
-  font-size: 1.4rem;
+  font-size: 1.35rem;
   font-weight: 700;
   line-height: 1;
   color: var(--text-muted);
 }
 
-.role {
-  margin: 0;
-  font-size: 1.3rem;
-  font-weight: 650;
-  letter-spacing: -0.015em;
-}
-
-.company {
-  display: block;
-  margin-top: 0.2rem;
-  font-weight: 600;
-  color: var(--accent-text);
-}
-
-.description {
-  margin: 0.85rem 0 0;
+.role-description {
+  margin: 1.3rem 0 0;
   color: var(--text-muted);
   font-size: 1.02rem;
-  line-height: 1.65;
+  line-height: 1.7;
+}
+
+.role-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin: 1.35rem 0 0;
+  padding: 1.2rem 0 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.role-tool {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  svg {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+}
+
+.education {
+  padding: 1.5rem 2rem 0.5rem;
+}
+
+.panel-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.credentials {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.credential {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+
+  & + & {
+    border-top: 1px solid var(--line);
+  }
+}
+
+.credential-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.credential-title {
+  display: block;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.credential .org {
+  margin-top: 0.15rem;
+  font-size: 0.92rem;
+}
+
+.status {
+  flex-shrink: 0;
+  font-family: var(--font-hand);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text-muted);
 }
 
 @media (max-width: 600px) {
-  .timeline {
-    --logo-size: 46px;
+  .role {
+    padding: 1.4rem 1.3rem 1.4rem;
   }
 
-  .experience-item {
+  .role-head {
+    display: grid;
+    grid-template-columns: auto 1fr;
     gap: 0.9rem;
   }
 
-  .content {
-    padding: 1rem 1.1rem;
+  .logo--lg {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+  }
+
+  .role-title {
+    font-size: 1.15rem;
+  }
+
+  .period {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .role-description {
+    font-size: 0.98rem;
+  }
+
+  .education {
+    padding: 1.25rem 1.3rem 0.35rem;
+  }
+
+  .credential {
+    flex-wrap: wrap;
+    gap: 0.85rem;
+  }
+
+  .credential-text {
+    flex-basis: calc(100% - 60px);
+  }
+
+  .status {
+    order: -1;
+    flex-basis: 100%;
+    font-size: 1.1rem;
   }
 }
 

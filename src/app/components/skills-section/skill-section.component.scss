@@ -6,36 +6,124 @@
   }
 }
 
-.skills-grid {
+.cards {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, auto);
+  gap: 0 1.25rem;
 
-  @media (max-width: 1000px) {
-    grid-template-columns: repeat(2, 1fr);
-
-    app-card:last-child:nth-child(odd) {
-      grid-column: 1 / -1;
-    }
-  }
-
-  @media (max-width: 640px) {
-    grid-template-columns: 1fr;
+  @media (max-width: 860px) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    gap: 1.25rem;
+    max-width: 480px;
+    margin-inline: auto;
   }
 }
 
-app-card:nth-child(4n + 1) {
-  --accent: var(--c-cyan);
+.card {
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  align-content: start;
+  padding: 1.75rem 1.5rem 1.6rem;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto;
+    height: 5px;
+    background: var(--accent);
+  }
+
+  &:nth-child(1) {
+    --accent: var(--c-cyan);
+  }
+
+  &:nth-child(2) {
+    --accent: var(--c-seafoam);
+  }
+
+  &:nth-child(3) {
+    --accent: var(--c-sun);
+  }
+
+  @media (max-width: 860px) {
+    display: block;
+  }
 }
 
-app-card:nth-child(4n + 2) {
-  --accent: var(--c-seafoam);
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 0.85rem;
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: var(--text);
 }
 
-app-card:nth-child(4n + 3) {
-  --accent: var(--c-sun);
+.card-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  font-size: 0.85rem;
+  color: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  background: var(--accent);
+  border: 1.5px solid color-mix(in srgb, var(--accent) 55%, var(--ink));
+  border-radius: 10px;
 }
 
-app-card:nth-child(4n + 4) {
-  --accent: var(--c-coral);
+.card-description {
+  margin: 0 0 1.35rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.tools {
+  display: grid;
+  align-content: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem 0.75rem;
+
+  @media (min-width: 861px) and (max-width: 1180px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  @media (max-width: 370px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tool {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  svg {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 1.35rem 1.25rem 1.5rem;
+  }
+
+  .tool {
+    font-size: 0.94rem;
+  }
 }

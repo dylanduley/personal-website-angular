@@ -3,23 +3,60 @@
   <div class="container">
     <app-section-header label="Work & Education" header="Experience" />
 
-    <ol class="timeline">
-      @for (item of items; track item.role) {
-        <li class="experience-item">
-          <div class="logo">
-            <img [src]="item.logo" [alt]="item.logoAlt" loading="lazy" decoding="async" />
+    <div class="experience">
+      @for (role of roles; track role.title) {
+        <article class="surface role">
+          <div class="role-head">
+            <span class="logo logo--lg">
+              <img [src]="role.logo" [alt]="role.logoAlt" loading="lazy" decoding="async" />
+            </span>
+            <div class="role-heading">
+              <h3 class="role-title">{{ role.title }}</h3>
+              <span class="org">{{ role.org }}</span>
+            </div>
+            <span class="period">{{ role.period }}</span>
           </div>
 
-          <div class="surface content">
-            <span class="period">{{ item.period }}</span>
-            <h3 class="role">{{ item.role }}</h3>
-            <span class="company">{{ item.org }}</span>
-            @if (item.description) {
-              <p class="description">{{ item.description }}</p>
+          <p class="role-description">{{ role.description }}</p>
+
+          <ul class="role-tools">
+            @for (tool of role.tags; track tool) {
+              @let logo = logos[tool];
+              <li class="role-tool">
+                @if (logo) {
+                  <svg
+                    [attr.viewBox]="logo.viewBox"
+                    [style.color]="logo.color"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path [attr.d]="logo.path" />
+                  </svg>
+                }
+                {{ tool }}
+              </li>
             }
-          </div>
-        </li>
+          </ul>
+        </article>
       }
-    </ol>
+
+      <section class="surface education">
+        <h3 class="panel-title">Education & certifications</h3>
+        <ul class="credentials">
+          @for (item of credentials; track item.title) {
+            <li class="credential">
+              <span class="logo">
+                <img [src]="item.logo" [alt]="item.logoAlt" loading="lazy" decoding="async" />
+              </span>
+              <span class="credential-text">
+                <span class="credential-title">{{ item.title }}</span>
+                <span class="org">{{ item.org }}</span>
+              </span>
+              <span class="status">{{ item.status }}</span>
+            </li>
+          }
+        </ul>
+      </section>
+    </div>
   </div>
 </section>

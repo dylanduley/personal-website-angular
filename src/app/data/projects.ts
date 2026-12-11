@@ -12,7 +12,7 @@ export const PROJECTS: Project[] = [
     title: 'Steady: CBT Companion',
     category: 'Next.js + Tailwind CSS',
     description:
-      'A product design case study: a CBT practice app for clients and a caseload dashboard for therapists. Clients check in, journal and work through exercises, then choose exactly what to share, so therapists can see who needs attention before each session. Uses synthetic data only.',
+      'A product design case study: a CBT practice app for clients, with a dashboard that shows therapists who needs attention before each session. Uses synthetic data only.',
     image: '/assets/images/web/steady.webp',
     github: 'https://github.com/dylanduley/behavioral-health',
     site: 'https://behavioral-health-steady.vercel.app/',
@@ -21,7 +21,7 @@ export const PROJECTS: Project[] = [
     title: 'Budget Kit',
     category: 'Next.js + Storybook',
     description:
-      'A design system and budget planning app, built by an AI agent team I set up and led. A library of 22 accessible React components, documented in Storybook, powers a planner for income, category budgets and expenses, with charts, CSV export and a six-month history. All data stays in the browser.',
+      'A budget planner built on a library of 22 accessible React components, documented in Storybook. Built by an AI agent team I set up and led.',
     image: '/assets/images/web/budget-kit.webp',
     github: 'https://github.com/dylanduley/budget-kit',
     site: 'https://budget-kit-react.vercel.app/',
@@ -30,7 +30,7 @@ export const PROJECTS: Project[] = [
     title: 'Covera: Agency Management',
     category: 'React + Vite',
     description:
-      'A demo agency management platform for a fictional insurance agency. Agents and admins work from a dashboard with an underwriting approval queue, client search, book of business, renewals, claims timelines, a service desk and reports. Built with Vite, Tailwind CSS and Recharts, using synthetic data only.',
+      'A demo agency management platform for a fictional insurance agency, with an underwriting queue, renewals, claims and reports. Uses synthetic data only.',
     image: '/assets/images/web/covera.webp',
     github: 'https://github.com/dylanduley/agency-management-platform',
     site: 'https://agency-management-platform-covera.vercel.app/',
@@ -57,7 +57,7 @@ export const PROJECTS: Project[] = [
     title: 'Pong',
     category: 'HTML + CSS + JS',
     description:
-      'A retro, pixel-art Pong game in plain JavaScript with no dependencies. Play against a CPU on three difficulty levels or with a friend on one keyboard, with a ball that speeds up each hit, a saved high score, chiptune sound effects and a day/night mode.',
+      'A retro pixel-art Pong game in plain JavaScript. Play the CPU on three difficulty levels or a friend on one keyboard, with chiptune sound and a day/night mode.',
     image: '/assets/images/web/pong.webp',
     github: 'https://github.com/dylanduley/pong-js',
     site: 'https://dylanduley.github.io/pong-js/',

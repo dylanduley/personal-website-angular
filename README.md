@@ -29,9 +29,9 @@ Then open http://localhost:4200.
 
 ## Project layout
 
-- `src/app/pages` - the Home, About and Portfolio pages
+- `src/app/pages` - the Home, About, Portfolio, Art and 404 pages
 - `src/app/components` - the sections and pieces those pages are built from
-- `src/app/data` - the site's content: projects, experience, skills, facts, social links and the artwork list
+- `src/app/data` - the site's content: projects, experience, skills, tech logos, facts, navigation, social links and the artwork list
 - `src/app/services` - the light / dark theme
 - `src/styles.scss` - colors, fonts and the shared styles
 - `src/assets` - images and fonts
@@ -52,3 +52,4 @@ Fonts and icons belong to their creators:
 
 - [Inter](https://rsms.me/inter/) and [Caveat](https://fonts.google.com/specimen/Caveat), SIL Open Font License 1.1
 - Icons from [Font Awesome Free](https://fontawesome.com/license/free), CC BY 4.0
+- Tech logos from [Simple Icons](https://simpleicons.org), CC0 1.0. The brands themselves belong to their owners.

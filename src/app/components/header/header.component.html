@@ -1,5 +1,5 @@
 <header class="header">
-  <a routerLink="/" class="brand-link" aria-label="Dylan Duley - Home Page">
+  <a routerLink="/" class="brand-link" aria-label="Dylan Duley, home">
     <img
       class="brand-mark"
       src="/assets/images/logo.webp"
@@ -11,7 +11,7 @@
   </a>
 
   <div class="header-right">
-    <nav class="nav-desktop" aria-label="Main Navigation">
+    <nav class="nav-desktop" aria-label="Main navigation">
       @for (link of links; track link.path) {
         <a
           [routerLink]="link.path"
@@ -54,7 +54,7 @@
   id="mobile-nav"
   class="nav-mobile"
   [class.is-open]="isMobileMenuOpen()"
-  aria-label="Mobile Navigation Menu"
+  aria-label="Mobile navigation"
 >
   <div class="nav-mobile-container">
     @for (link of links; track link.path) {

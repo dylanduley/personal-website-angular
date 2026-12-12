@@ -3,6 +3,7 @@ import { NavigationEnd, Router, RouterLink, RouterLinkActive } from '@angular/ro
 import { filter } from 'rxjs';
 import { ThemeService } from '../../services/theme.service';
 import { IconComponent } from '../icon/icon.component';
+import { NAV_LINKS } from '../../data/navigation';
 
 @Component({
   selector: 'app-header',
@@ -22,12 +23,7 @@ export class HeaderComponent {
   protected readonly theme = inject(ThemeService);
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
 
-  readonly links = [
-    { path: '/', label: 'Home', exact: true },
-    { path: '/about', label: 'About', exact: false },
-    { path: '/portfolio', label: 'Portfolio', exact: false },
-    { path: '/art', label: 'Art', exact: false },
-  ];
+  readonly links = NAV_LINKS;
 
   readonly isMobileMenuOpen = signal(false);
   readonly isScrolled = signal(false);

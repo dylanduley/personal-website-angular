@@ -49,11 +49,11 @@ const PATHS = {
     }
 
     .wave-back {
-      fill: color-mix(in srgb, var(--wave-a, var(--c-cyan)) 35%, transparent);
+      fill: color-mix(in srgb, var(--c-cyan) 35%, transparent);
     }
 
     .wave-mid {
-      fill: color-mix(in srgb, var(--wave-b, var(--c-seafoam)) 45%, transparent);
+      fill: color-mix(in srgb, var(--c-seafoam) 45%, transparent);
     }
 
     .wave-front {

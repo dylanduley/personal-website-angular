@@ -4,6 +4,7 @@ export interface Project {
   description: string;
   image: string;
   github?: string;
+  figma?: string;
   site?: string;
 }
 
@@ -33,6 +34,8 @@ export const PROJECTS: Project[] = [
       'A demo clinic portal for a fictional primary care practice, with patient charts, scheduling, lab results and reports. Uses synthetic patient data only.',
     image: '/assets/images/web/carefold.webp',
     github: 'https://github.com/dylanduley/carefold',
+    figma:
+      'https://www.figma.com/design/dsi5StVXFjadNceqpkv5tZ/Carefold-Product-Design?node-id=3013-1834',
     site: 'https://carefold-management-platform.vercel.app/',
   },
   {

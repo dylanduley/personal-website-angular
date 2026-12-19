@@ -48,6 +48,15 @@ export const PROJECTS: Project[] = [
     site: 'https://doodle-plaza.vercel.app/',
   },
   {
+    title: 'Polako: Language Course',
+    category: 'React + Vite',
+    description:
+      'A free course for Croatian, Bosnian and Serbian, inspired by Duolingo and Babbel, with lessons, flashcards, a noun case trainer and a word library. No account needed.',
+    image: '/assets/images/web/polako.webp',
+    github: 'https://github.com/dylanduley/polako',
+    site: 'https://polako-language.vercel.app/',
+  },
+  {
     title: 'Personal Website',
     category: 'Angular + SCSS',
     description:

@@ -29,6 +29,11 @@
                 "glob": "{robots.txt,sitemap.xml}",
                 "input": "src",
                 "output": "/"
+              },
+              {
+                "glob": "{favicon.ico,apple-touch-icon.png}",
+                "input": "src/assets",
+                "output": "/"
               }
             ],
             "styles": [

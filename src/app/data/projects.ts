@@ -75,14 +75,6 @@ export const PROJECTS: Project[] = [
     site: 'https://dylanduley.github.io/pong-js/',
   },
   {
-    title: 'Random Quotes',
-    category: 'HTML + CSS + JS',
-    description: 'A static site that displays a random quote from a curated collection.',
-    image: '/assets/images/web/random-quotes.webp',
-    github: 'https://github.com/dylanduley/random-quotes',
-    site: 'https://dylanduley.github.io/random-quotes/',
-  },
-  {
     title: 'Snake Game',
     category: 'Java + Swing',
     description:

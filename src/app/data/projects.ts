@@ -19,13 +19,13 @@ export const PROJECTS: Project[] = [
     site: 'https://behavioral-health-steady.vercel.app/',
   },
   {
-    title: 'Budget Kit',
-    category: 'Next.js + Storybook',
+    title: 'Polako: Language Course',
+    category: 'React + Vite',
     description:
-      'A budget planner built on a library of 22 accessible React components, documented in Storybook. Built by an AI agent team I set up and led.',
-    image: '/assets/images/web/budget-kit.webp',
-    github: 'https://github.com/dylanduley/budget-kit',
-    site: 'https://budget-kit-react.vercel.app/',
+      'A free course for Croatian, Bosnian and Serbian, inspired by Duolingo and Babbel, with lessons, flashcards, a noun case trainer and a word library. No account needed.',
+    image: '/assets/images/web/polako.webp',
+    github: 'https://github.com/dylanduley/polako',
+    site: 'https://polako-language.vercel.app/',
   },
   {
     title: 'Carefold: Clinic Portal',
@@ -48,13 +48,13 @@ export const PROJECTS: Project[] = [
     site: 'https://doodle-plaza.vercel.app/',
   },
   {
-    title: 'Polako: Language Course',
-    category: 'React + Vite',
+    title: 'Budget Kit',
+    category: 'Next.js + Storybook',
     description:
-      'A free course for Croatian, Bosnian and Serbian, inspired by Duolingo and Babbel, with lessons, flashcards, a noun case trainer and a word library. No account needed.',
-    image: '/assets/images/web/polako.webp',
-    github: 'https://github.com/dylanduley/polako',
-    site: 'https://polako-language.vercel.app/',
+      'A budget planner built on a library of 22 accessible React components, documented in Storybook. Built by an AI agent team I set up and led.',
+    image: '/assets/images/web/budget-kit.webp',
+    github: 'https://github.com/dylanduley/budget-kit',
+    site: 'https://budget-kit-react.vercel.app/',
   },
   {
     title: 'Personal Website',
